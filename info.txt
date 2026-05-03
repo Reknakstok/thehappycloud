@@ -1,0 +1,3 @@
+cd .\thehappycloud
+
+php -S localhost:8000

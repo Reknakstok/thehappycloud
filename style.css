@@ -1,0 +1,32 @@
+.onder{
+    display: flex;
+}
+
+.container1 {
+    border: 5px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+.container2 {
+    border: 5px solid black;
+    margin: 10px;
+    padding: 10px;
+    flex: 3;
+}
+.container3 {
+    border: 5px solid black;
+    margin: 10px;
+    padding: 10px;
+    flex: 2;
+}
+
+.container1 th,
+.container1 td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.container1 th {
+    background-color: #f2f2f2;
+}
